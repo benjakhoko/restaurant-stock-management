@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>St Thomas Stock Manager</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="login">
+    <section id="loginPage" class="login-shell">
+      <div class="login-art">
+        <div class="login-brand">
+          <img src="assets/logo.svg" alt="St Thomas logo" class="brand-mark-lg">
+          <div>
+            <span class="eyebrow">Restaurant Stock Suite</span>
+            <h1>St Thomas</h1>
+          </div>
+        </div>
+        <div class="login-metrics">
+          <div>
+            <strong>148</strong>
+            <span>stock items</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>kitchen visibility</span>
+          </div>
+          <div>
+            <strong>12</strong>
+            <span>low alerts</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="login-panel">
+        <form id="loginForm" class="auth-card">
+          <img src="assets/logo.svg" alt="St Thomas logo" class="brand-mark">
+          <h2>Sign in</h2>
+          <p class="text-muted mb-4">Choose a workspace role and continue.</p>
+
+          <div class="role-switch mb-4" role="group" aria-label="Select role">
+            <button type="button" class="role-choice active" data-role="admin">
+              <i class="bi bi-shield-check"></i>
+              Admin
+            </button>
+            <button type="button" class="role-choice" data-role="chef">
+              <i class="bi bi-egg-fried"></i>
+              Chef
+            </button>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control form-control-lg" id="email" value="admin@stthomas.test" required>
+          </div>
+          <div class="mb-4">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control form-control-lg" id="password" value="password" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg w-100">
+            <i class="bi bi-box-arrow-in-right"></i>
+            Login
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <div class="toast-container position-fixed top-0 end-0 p-3" id="toastHost"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

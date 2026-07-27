@@ -1,0 +1,13 @@
+<svg width="360" height="260" viewBox="0 0 360 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="emptyTitle">
+  <title id="emptyTitle">Empty table illustration</title>
+  <rect x="36" y="34" width="288" height="180" rx="18" fill="#F5F7FB"/>
+  <rect x="68" y="76" width="224" height="104" rx="12" fill="#FFFFFF" stroke="#E4E8EF" stroke-width="3"/>
+  <path d="M94 110H266" stroke="#D7DEE8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M94 136H226" stroke="#D7DEE8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M94 162H194" stroke="#D7DEE8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="280" cy="72" r="34" fill="#226F54"/>
+  <path d="M267 72L276 81L294 61" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 205H260" stroke="#C98B2C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M132 205L118 232" stroke="#C98B2C" stroke-width="8" stroke-linecap="round"/>
+  <path d="M228 205L242 232" stroke="#C98B2C" stroke-width="8" stroke-linecap="round"/>
+</svg>

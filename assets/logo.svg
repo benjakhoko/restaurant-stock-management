@@ -1,0 +1,10 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">St Thomas</title>
+  <rect width="96" height="96" rx="20" fill="#226F54"/>
+  <path d="M24 57C24 43.7452 34.7452 33 48 33C61.2548 33 72 43.7452 72 57H24Z" fill="#F9F4E8"/>
+  <path d="M30 57H66V64C66 67.3137 63.3137 70 60 70H36C32.6863 70 30 67.3137 30 64V57Z" fill="#D1493F"/>
+  <path d="M39 28C39 23.5817 42.5817 20 47 20H49C53.4183 20 57 23.5817 57 28V35H39V28Z" fill="#F9F4E8"/>
+  <path d="M33 26C35.6667 27.6667 37 30.3333 37 34V45" stroke="#F9F4E8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M63 26C60.3333 27.6667 59 30.3333 59 34V45" stroke="#F9F4E8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M39 46C44.3333 42.6667 51.6667 42.6667 57 46" stroke="#226F54" stroke-width="4" stroke-linecap="round"/>
+</svg>
